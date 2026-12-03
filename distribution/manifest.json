@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "modpackVersion": "1.0.270",
+  "modpackVersion": "1.0.271",
   "minecraftVersion": "1.21.1",
   "fabricLoaderVersion": "0.19.3",
-  "generatedAt": "2026-12-03T18:30:28Z",
-  "baseUrl": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-6c39211ecf775fe3eae86860/",
+  "generatedAt": "2026-12-03T18:52:38Z",
+  "baseUrl": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-15fb31654f0189233f6e8fbf/",
   "launcher": {
     "name": "Héritage Launcher",
     "serverName": "L'Héritage de Poudlard",
@@ -960,6 +960,13 @@
       "type": "mod"
     },
     {
+      "path": "mods/MetalUpscaler-fabric-0.5.0+mc1.21.1.jar",
+      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-15fb31654f0189233f6e8fbf/458f4e491e420381-mods_MetalUpscaler-fabric-0.5.0_mc1.21.1.jar",
+      "size": 628,
+      "sha256": "458f4e491e420381e2400f8265c4cc9359e9ae40ad345752c7820e56c5744d84",
+      "type": "mod"
+    },
+    {
       "path": "mods/Pehkui-3.8.3+1.14.4-1.21.jar",
       "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_Pehkui-3.8.3_1.14.4-1.21__1d85ed14.jar",
       "size": 555041,
@@ -1695,6 +1702,6 @@
       "type": "shaderpack"
     }
   ],
-  "contentId": "a4b5f36ec516739018de11a06db66e54b028140e4d57dd83502c4f554b03317a",
-  "revision": "pack-6c39211ecf775fe3eae86860"
+  "contentId": "15fb31654f0189233f6e8fbf208692d384e5ede26003e599e59b26b7c2cbe73d",
+  "revision": "pack-15fb31654f0189233f6e8fbf"
 }
