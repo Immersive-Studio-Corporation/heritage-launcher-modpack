@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "modpackVersion": "1.0.273",
+  "modpackVersion": "1.0.274",
   "minecraftVersion": "1.21.1",
   "fabricLoaderVersion": "0.19.3",
-  "generatedAt": "2026-12-03T20:44:30Z",
-  "baseUrl": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-60de563ed862d2d6ede06524/",
+  "generatedAt": "2026-12-03T21:10:01Z",
+  "baseUrl": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-97d5243dc545e7d491c64cc0/",
   "launcher": {
     "name": "Héritage Launcher",
     "serverName": "L'Héritage de Poudlard",
@@ -1165,9 +1165,9 @@
     {
       "path": "mods/grille-pain-2000-0.1.0.jar",
       "type": "mod",
-      "size": 293656,
-      "sha256": "1e9d9626294a364a9883fa08cbf463cc971e6d1607e1d6f8e01592ede2ef10bf",
-      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-60de563ed862d2d6ede06524/1e9d9626294a364a-mods_grille-pain-2000-0.1.0.jar"
+      "size": 302626,
+      "sha256": "75e1526f4ec2f66b37111927849f799f1833d132d211b77c95b6556fd4de415b",
+      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-97d5243dc545e7d491c64cc0/75e1526f4ec2f66b-mods_grille-pain-2000-0.1.0.jar"
     },
     {
       "path": "mods/handcrafted-fabric-1.21.1-4.0.3.jar",
@@ -1702,6 +1702,6 @@
       "type": "shaderpack"
     }
   ],
-  "contentId": "60de563ed862d2d6ede065241c893fb341d2f49d07b3a7fc8a1011831501a771",
-  "revision": "pack-60de563ed862d2d6ede06524"
+  "contentId": "97d5243dc545e7d491c64cc052b788584233868aa650955350403581c0160c35",
+  "revision": "pack-97d5243dc545e7d491c64cc0"
 }
