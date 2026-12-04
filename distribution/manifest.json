@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "modpackVersion": "1.0.276",
+  "modpackVersion": "1.0.277",
   "minecraftVersion": "1.21.1",
   "fabricLoaderVersion": "0.19.3",
-  "generatedAt": "2026-12-04T19:18:39Z",
-  "baseUrl": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-324f3662bce4d519d21ebe1b/",
+  "generatedAt": "2026-12-04T19:32:44Z",
+  "baseUrl": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-39946e01ffb9f9ee60f38330/",
   "launcher": {
     "name": "Héritage Launcher",
     "serverName": "L'Héritage de Poudlard",
@@ -1165,9 +1165,9 @@
     {
       "path": "mods/grille-pain-2000-0.1.0.jar",
       "type": "mod",
-      "size": 304348,
-      "sha256": "c9b4b092a5e1d8f22df95c46d42c2d2c2a1cc625d78b149dceff44d4ec64b20d",
-      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-324f3662bce4d519d21ebe1b/c9b4b092a5e1d8f2-mods_grille-pain-2000-0.1.0.jar"
+      "size": 316756,
+      "sha256": "5676c4f1513574920d873f0b1f4349f3de362d94eb8376c07e043efebcca8f5c",
+      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-39946e01ffb9f9ee60f38330/5676c4f151357492-mods_grille-pain-2000-0.1.0.jar"
     },
     {
       "path": "mods/handcrafted-fabric-1.21.1-4.0.3.jar",
@@ -1707,8 +1707,15 @@
       "size": 57876,
       "sha256": "0cd989a1566dd8876c2245178675d217519e9f671c34979e8b913468fe9425b8",
       "type": "mod"
+    },
+    {
+      "path": "config/dirtyaliasing.properties",
+      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-39946e01ffb9f9ee60f38330/7232fec0a70a0557-config_dirtyaliasing.properties",
+      "size": 207,
+      "sha256": "7232fec0a70a05573bce249a4e0d60484f24b1bd6036429d296d22440caaf975",
+      "type": "config"
     }
   ],
-  "contentId": "324f3662bce4d519d21ebe1bb37cb8c440b30c4eac84bf0ea3c8f5b2a6cc4415",
-  "revision": "pack-324f3662bce4d519d21ebe1b"
+  "contentId": "39946e01ffb9f9ee60f38330f8fb1bda63866518f9c4fa9486853492d8466ad1",
+  "revision": "pack-39946e01ffb9f9ee60f38330"
 }
