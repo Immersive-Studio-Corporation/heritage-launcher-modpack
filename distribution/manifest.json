@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "modpackVersion": "1.0.278",
+  "modpackVersion": "1.0.279",
   "minecraftVersion": "1.21.1",
   "fabricLoaderVersion": "0.19.3",
-  "generatedAt": "2026-12-07T15:46:44Z",
-  "baseUrl": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-6eb8369f143b54d74a8c8492/",
+  "generatedAt": "2026-12-07T16:23:26Z",
+  "baseUrl": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-66309873934f13082b0d09ec/",
   "launcher": {
     "name": "Héritage Launcher",
     "serverName": "L'Héritage de Poudlard",
@@ -1415,6 +1415,13 @@
       "type": "mod"
     },
     {
+      "path": "mods/mixinextras-fabric-0.5.5.jar",
+      "type": "mod",
+      "size": 727864,
+      "sha256": "5da883dc4bfb16e4ceca3f16d8c4ad937bdfb1ce337ed5ba15472d4d81dd6242",
+      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-66309873934f13082b0d09ec/5da883dc4bfb16e4-903ca6a4f5ce-mixinextras-fabric-0.5.5.jar"
+    },
+    {
       "path": "mods/modmenu-11.0.4.jar",
       "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/v6Xx3fbU/modmenu-11.0.4.jar",
       "size": 973059,
@@ -1723,6 +1730,6 @@
       "type": "shaderpack"
     }
   ],
-  "contentId": "a21ee3df93cf8f51307b5207108670c923d3831992bf1b90f9108298bad7581a",
-  "revision": "pack-6eb8369f143b54d74a8c8492"
+  "contentId": "e6aeb8726b27ec4a244f49e2b3379abd14e29ab557468ba589abc053e3b83f01",
+  "revision": "pack-66309873934f13082b0d09ec"
 }
