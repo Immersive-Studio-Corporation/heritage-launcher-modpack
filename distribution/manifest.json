@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "modpackVersion": "1.0.277",
+  "modpackVersion": "1.0.278",
   "minecraftVersion": "1.21.1",
   "fabricLoaderVersion": "0.19.3",
-  "generatedAt": "2026-12-04T19:32:44Z",
-  "baseUrl": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-39946e01ffb9f9ee60f38330/",
+  "generatedAt": "2026-12-07T15:46:44Z",
+  "baseUrl": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-6eb8369f143b54d74a8c8492/",
   "launcher": {
     "name": "Héritage Launcher",
     "serverName": "L'Héritage de Poudlard",
@@ -96,6 +96,13 @@
       "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/config_creativecore-client__3a307852.json",
       "size": 23,
       "sha256": "acb6c8c1394d4d6f2d0c98d5c314c5ef8ad34b8a76f0a420fc596733bcbc51ac",
+      "type": "config"
+    },
+    {
+      "path": "config/dirtyaliasing.properties",
+      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-39946e01ffb9f9ee60f38330/7232fec0a70a0557-config_dirtyaliasing.properties",
+      "size": 207,
+      "sha256": "7232fec0a70a05573bce249a4e0d60484f24b1bd6036429d296d22440caaf975",
       "type": "config"
     },
     {
@@ -848,18 +855,18 @@
       "type": "mod"
     },
     {
-      "path": "mods/Axiom-5.4.2-for-MC1.21.1.jar",
-      "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_Axiom-5.4.2-for-MC1.21.1__25f2e1bf.jar",
-      "size": 47067416,
-      "sha256": "ecb14b29e7eb4cdc5c1f299782d32a2c26202292a8a9b4060a9104526e6d7267",
-      "type": "mod"
+      "path": "mods/Axiom-6.1.5-for-MC1.21.1.jar",
+      "type": "mod",
+      "size": 47182465,
+      "sha256": "1486bd5092a2faf0d60bd58ce8b5e7a8e6be3754ca0efa7aa385cb534894a1df",
+      "url": "https://cdn.modrinth.com/data/N6n5dqoA/versions/wgJEj8EH/Axiom-6.1.5-for-MC1.21.1.jar"
     },
     {
-      "path": "mods/CameraOverhaul-v2.1.1-fabric+mc[1.21-1.21.2].jar",
-      "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_CameraOverhaul-v2.1.1-fabric_mc_1.21-1.21.2___3d9ff2bc.jar",
-      "size": 140021,
-      "sha256": "a8a82ccb209537522e5dde2cbf644fc29bd3808b4dec5f310c794da9bb3ba96c",
-      "type": "mod"
+      "path": "mods/CameraOverhaul-v2.1.2-fabric+mc[1.21-1.21.2].jar",
+      "type": "mod",
+      "size": 140020,
+      "sha256": "0b09af97793995b0a93ec0a164ff8d0c189c81e9e07f442974abbac229fe53cd",
+      "url": "https://cdn.modrinth.com/data/m0oRwcZx/versions/B9tByLOZ/CameraOverhaul-v2.1.2-fabric%2Bmc%5B1.21-1.21.2%5D.jar"
     },
     {
       "path": "mods/Camerapture-1.10.12+mc1.21.1-fabric.jar",
@@ -869,25 +876,25 @@
       "type": "mod"
     },
     {
-      "path": "mods/Controlling-fabric-1.21.1-19.0.5.jar",
-      "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_Controlling-fabric-1.21.1-19.0.5__c44ebf23.jar",
-      "size": 83679,
-      "sha256": "c0150c5bfbc77f27b92f24a5a9c2edc462eba8c8f912635757c5deb3a0a93f8d",
-      "type": "mod"
+      "path": "mods/Controlling-fabric-1.21.1-19.0.7.jar",
+      "type": "mod",
+      "size": 83680,
+      "sha256": "152fae24e4a1fccf11f27c2feddba113a81592f24f016736b5fbecf63fd69ad4",
+      "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/MlF11VHz/Controlling-fabric-1.21.1-19.0.7.jar"
     },
     {
-      "path": "mods/CreativeCore_FABRIC_v2.13.39_mc1.21.1.jar",
-      "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_CreativeCore_FABRIC_v2.13.39_mc1.21.1__6fc6a535.jar",
-      "size": 1247692,
-      "sha256": "a0813d3b342fae016eaad9b11a3f153efba01a2caa1221033adb865c49140f70",
-      "type": "mod"
+      "path": "mods/CreativeCore_FABRIC_v2.13.54_mc1.21.1.jar",
+      "type": "mod",
+      "size": 1257310,
+      "sha256": "810f00498accd2e95ff2263055b1e86c7ef1e93ab778cdc48eb91e7113b1e2ba",
+      "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/Ise84NW9/CreativeCore_FABRIC_v2.13.54_mc1.21.1.jar"
     },
     {
-      "path": "mods/Dawn Of Time-fabric-1.21.1-1.6.6.jar",
-      "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_Dawn_Of_Time-fabric-1.21.1-1.6.6__85093447.jar",
-      "size": 3139846,
-      "sha256": "97899029ef727d94e33853420b64598452b612d38aafdf56bb487ed72ded4d62",
-      "type": "mod"
+      "path": "mods/Dawn Of Time-fabric-1.21.1-1.6.8.jar",
+      "type": "mod",
+      "size": 3450357,
+      "sha256": "6f905a9cb80739a4773af4a00c19ee7b182e0931e07f0801ffad64ae1fa9dba8",
+      "url": "https://cdn.modrinth.com/data/RgWXq0La/versions/OX2UPX7m/Dawn%20Of%20Time-fabric-1.21.1-1.6.8.jar"
     },
     {
       "path": "mods/EmoteLHPD-fabric.jar",
@@ -897,11 +904,11 @@
       "type": "mod"
     },
     {
-      "path": "mods/EnhancedVisuals_FABRIC_v1.8.29_mc1.21.1.jar",
-      "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_EnhancedVisuals_FABRIC_v1.8.29_mc1.21.1__38430b81.jar",
-      "size": 4736793,
-      "sha256": "4c44d9f7e22677a1e2490ec0fbda10ea0521f7715628d3d2331dd6d426149269",
-      "type": "mod"
+      "path": "mods/EnhancedVisuals_FABRIC_v1.8.34_mc1.21.1.jar",
+      "type": "mod",
+      "size": 4737205,
+      "sha256": "ede7115723d2b9f31148bf641305fb1c187ec797594b81e274be865aad6f5e15",
+      "url": "https://cdn.modrinth.com/data/KjL0jE2w/versions/WTPVKIiC/EnhancedVisuals_FABRIC_v1.8.34_mc1.21.1.jar"
     },
     {
       "path": "mods/Female-Gender-Mod-fabric-3.2.1+1.21.jar",
@@ -939,11 +946,11 @@
       "type": "mod"
     },
     {
-      "path": "mods/ImmediatelyFast-Fabric-1.6.10+1.21.1.jar",
-      "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_ImmediatelyFast-Fabric-1.6.10_1.21.1__8c1ab598.jar",
-      "size": 342770,
-      "sha256": "211a6784185e9a5e7f631c38de35c580a8b88b2f30eb6850216497bbaefc7cf9",
-      "type": "mod"
+      "path": "mods/ImmediatelyFast-Fabric-1.6.15+1.21.1.jar",
+      "type": "mod",
+      "size": 342235,
+      "sha256": "9c391f0864caf9083cac98e44b1ab6235e45fbf340efda5ba75e0a21929d05d5",
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/aLnBqxFW/ImmediatelyFast-Fabric-1.6.15%2B1.21.1.jar"
     },
     {
       "path": "mods/Kilt-21.1.10-heritage.12.jar",
@@ -995,11 +1002,11 @@
       "type": "mod"
     },
     {
-      "path": "mods/architectury-13.0.11-fabric.jar",
-      "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_architectury-13.0.11-fabric__b0f3a5fa.jar",
-      "size": 600921,
-      "sha256": "ab17d5c7d8d8c93cc713437ed426f0ff0d6f802a48fff0c579a9bd3aaa833efd",
-      "type": "mod"
+      "path": "mods/architectury-13.0.12-fabric.jar",
+      "type": "mod",
+      "size": 600949,
+      "sha256": "6caac47b3cdae0bcc6ccfbe31dbecc87dab5f43ac461a87f21c63498e8e90ca5",
+      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/WklfM1A0/architectury-13.0.12-fabric.jar"
     },
     {
       "path": "mods/aslan-house-points-0.1.1.jar",
@@ -1016,11 +1023,11 @@
       "type": "mod"
     },
     {
-      "path": "mods/beautify-2.0.0+1.21.1.jar",
-      "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_beautify-2.0.0_1.21.1__758a249b.jar",
-      "size": 837607,
-      "sha256": "134da1a8e3841f0a14004e839bd1e0a9d091cc5769a82b0052cebda2804ac4fd",
-      "type": "mod"
+      "path": "mods/beautify-3.7.5-fabric+1.21.1.jar",
+      "type": "mod",
+      "size": 901745,
+      "sha256": "880c0cdbc0c267ca780ae3127a418758c8a939ee4f1e42b761149bd19dd9d852",
+      "url": "https://cdn.modrinth.com/data/DhSSvaxs/versions/jvXuxWAz/beautify-3.7.5-fabric%2B1.21.1.jar"
     },
     {
       "path": "mods/bluelib-2.3.2-heritage.2-fabric-1.21.1.jar",
@@ -1051,11 +1058,11 @@
       "type": "mod"
     },
     {
-      "path": "mods/craftedcore-5.8.2.jar",
-      "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_craftedcore-5.8.2__73efef81.jar",
-      "size": 785306,
-      "sha256": "12a285bcf414026caa89d5a33446476b22ed42f777b21b502e1e4059a7db3ebb",
-      "type": "mod"
+      "path": "mods/craftedcore-5.8.3.jar",
+      "type": "mod",
+      "size": 783310,
+      "sha256": "3382535b1830829e81764ecb1bac1943189d0a8396051f1970b10312902a21d3",
+      "url": "https://cdn.modrinth.com/data/Dg7PHdkJ/versions/uYDWjuMl/craftedcore-5.8.3.jar"
     },
     {
       "path": "mods/create-1.21.1-6.0.10.jar",
@@ -1072,11 +1079,11 @@
       "type": "mod"
     },
     {
-      "path": "mods/crittersandcompanions-fabric-1.21.1-2.3.4.jar",
-      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-127d38ae11dc4725e6a04269/80afd705b02b68ba-mods_crittersandcompanions-fabric-1.21.1-2.3.4.jar",
-      "size": 3996131,
-      "sha256": "80afd705b02b68baf2199421a112cb806697ffe6b28cc5bdd860eb305d1a949a",
-      "type": "mod"
+      "path": "mods/crittersandcompanions-fabric-1.21.1-2.7.0.jar",
+      "type": "mod",
+      "size": 4193551,
+      "sha256": "02f91e85b53cff8da257d74f3924f42f9ca44238d8a4c04d226470581c476341",
+      "url": "https://cdn.modrinth.com/data/Yd4wb5wZ/versions/p19ZPlZD/crittersandcompanions-fabric-1.21.1-2.7.0.jar"
     },
     {
       "path": "mods/cuffed-fabric-1.21.1-1.3.14-fabric.1.jar",
@@ -1090,6 +1097,13 @@
       "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_decocraft_nature-1.0.7-1.21.1-fabric__5fd055fc.jar",
       "size": 34700606,
       "sha256": "c6e09c176898528f61c7a279937eaae1fef3af6f1890e49b289a57341af6a052",
+      "type": "mod"
+    },
+    {
+      "path": "mods/dirtyaliasing-1.21.1-fabric-1.1.0.jar",
+      "url": "https://cdn.modrinth.com/data/kKmFt5JM/versions/9nXxdKEO/dirtyaliasing-1.21.1-fabric-1.1.0.jar",
+      "size": 57876,
+      "sha256": "0cd989a1566dd8876c2245178675d217519e9f671c34979e8b913468fe9425b8",
       "type": "mod"
     },
     {
@@ -1107,25 +1121,25 @@
       "type": "mod"
     },
     {
-      "path": "mods/fabric-api-0.116.17+1.21.1.jar",
-      "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_fabric-api-0.116.17_1.21.1__93e7b69f.jar",
-      "size": 2452735,
-      "sha256": "79ac44b40780acbd884b34c50be1e39af682847e5f5cb3b1fddeeaa768dce800",
-      "type": "mod"
+      "path": "mods/fabric-api-0.116.19+1.21.1.jar",
+      "type": "mod",
+      "size": 2453994,
+      "sha256": "45eaea339da225d036151f1781566fd57359679f565e4677e040e448617db86d",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar"
     },
     {
-      "path": "mods/fabric-language-kotlin-1.13.12+kotlin.2.4.0.jar",
-      "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_fabric-language-kotlin-1.13.12_kotlin.2.4.0__66db935e.jar",
-      "size": 8076848,
-      "sha256": "36c5dd8b728e3470d2882ae63119b93a20500fc0ea6f5c945c12bf65b5ab1832",
-      "type": "mod"
+      "path": "mods/fabric-language-kotlin-1.13.14+kotlin.2.4.20.jar",
+      "type": "mod",
+      "size": 8143094,
+      "sha256": "a2254c534ae692926fe8f45661ed84039fafc572ad8d13be3e1f4a3af7bb2fbd",
+      "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/KcCe0rZz/fabric-language-kotlin-1.13.14%2Bkotlin.2.4.20.jar"
     },
     {
-      "path": "mods/fancymenu_fabric_3.2.5_MC_1.21.jar",
-      "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_fancymenu_fabric_3.2.5_MC_1.21__c88286fa.jar",
-      "size": 2691793,
-      "sha256": "623faa08d05bba7d3a81d46859fe978b15217d855b7368601d74b8f5b0ce8a35",
-      "type": "mod"
+      "path": "mods/fancymenu_fabric_3.11.1_MC_1.21.1.jar",
+      "type": "mod",
+      "size": 38544780,
+      "sha256": "238d82b4b3ecd096c9304d18943360c29f6bff0a1b49c6ec140e5bde3b4b0d25",
+      "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/5gN8ZkT4/fancymenu_fabric_3.11.1_MC_1.21.1.jar"
     },
     {
       "path": "mods/ferritecore-7.0.3-fabric.jar",
@@ -1149,11 +1163,11 @@
       "type": "mod"
     },
     {
-      "path": "mods/fzzy_config-0.7.6+1.21.jar",
-      "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_fzzy_config-0.7.6_1.21__c7a95359.jar",
-      "size": 2365335,
-      "sha256": "323dc065cc3aaeb7f908be7e5d31070a25d4188b433ed770a79700ef8f5e8f7d",
-      "type": "mod"
+      "path": "mods/fzzy_config-0.7.7+1.21.jar",
+      "type": "mod",
+      "size": 2387721,
+      "sha256": "8183d6bf61e2b222bd628e0d3f6a01da50839244054e27ba4532e1768d709b8f",
+      "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/zFccjYag/fzzy_config-0.7.7%2B1.21.jar"
     },
     {
       "path": "mods/geckolib-fabric-1.21.1-4.9.1.jar",
@@ -1196,6 +1210,13 @@
       "size": 35591,
       "sha256": "bd678cc12e6aa6fcaae99c93bab51a7fb232c3b6f9bc82a76a6b4e823a8a8f09",
       "type": "mod"
+    },
+    {
+      "path": "mods/heritage-display-0.1.0.jar",
+      "type": "mod",
+      "size": 73505,
+      "sha256": "537cc4545833dedacb0df40bc54fea43286cbc7cb92f3a55fe5136b5bff4f22a",
+      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-6eb8369f143b54d74a8c8492/537cc4545833deda-96df87466d2b-heritage-display-0.1.0.jar"
     },
     {
       "path": "mods/heritage-emote-pack-1.0.0.jar",
@@ -1303,18 +1324,18 @@
       "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-86fc9c8a83252a1dfbeb5bc1/ae1b7b38a951ca44-93a318e147d9-hprp-portraits-muraux-0.2.0.jar"
     },
     {
-      "path": "mods/immersive_furniture-fabric-0.2.2+1.21.1.jar",
-      "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_immersive_furniture-fabric-0.2.2_1.21.1__2429b970.jar",
-      "size": 930644,
-      "sha256": "fac92585783eff3953884593c91f5b3b875db8aa3d713cca9d7db571698c7bd0",
-      "type": "mod"
+      "path": "mods/immersive_furniture-fabric-0.5.0+1.21.1.jar",
+      "type": "mod",
+      "size": 1107943,
+      "sha256": "35e8e8c5a53fd487e1ff7f7f596e9f82230b766bc86019be4dcc3b0a6106ea7a",
+      "url": "https://cdn.modrinth.com/data/SvN6UGeF/versions/cXB7RtFu/immersive_furniture-fabric-0.5.0%2B1.21.1.jar"
     },
     {
-      "path": "mods/immersive_melodies-fabric-0.6.4+1.21.1.jar",
-      "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_immersive_melodies-fabric-0.6.4_1.21.1__f21efbd4.jar",
-      "size": 5531820,
-      "sha256": "cd08cd76975ea98fcafbe555f20b592e2a5ffc5433eb6b0b6bf98338fe47f597",
-      "type": "mod"
+      "path": "mods/immersive_melodies-fabric-0.8.6+1.21.1.jar",
+      "type": "mod",
+      "size": 5584567,
+      "sha256": "82528f4288452d298ea66a991f5f27dba2656f3848b6dc513d5e125e9429cd19",
+      "url": "https://cdn.modrinth.com/data/TaSmHw8V/versions/JO8KXeIQ/immersive_melodies-fabric-0.8.6%2B1.21.1.jar"
     },
     {
       "path": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
@@ -1366,11 +1387,11 @@
       "type": "mod"
     },
     {
-      "path": "mods/magic_vibe_decorations-2.8.0-fabric-1.21-1.21.1.jar",
-      "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_magic_vibe_decorations-2.8.0-fabric-1.21-1.21.1__4f100d9c.jar",
-      "size": 1936101,
-      "sha256": "44cd6ef4a5ca3671be413f041c0da66c8bbf325fd3156b5f81c62ace2c869fae",
-      "type": "mod"
+      "path": "mods/magic_vibe_decorations-4.0.0-fabric-1.21.1.jar",
+      "type": "mod",
+      "size": 1239157,
+      "sha256": "f0022ed18d7261f0a68f7ff47df5e7f0175e5508daa09668fc2ab97de35b2bd4",
+      "url": "https://cdn.modrinth.com/data/MPAgKQOE/versions/gH8DnmQb/magic_vibe_decorations-4.0.0-fabric-1.21.1.jar"
     },
     {
       "path": "mods/mcw-doors-1.1.5-mc1.21.1fabric.jar",
@@ -1408,11 +1429,11 @@
       "type": "mod"
     },
     {
-      "path": "mods/notenoughanimations-fabric-1.12.4-mc1.21.1.jar",
-      "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_notenoughanimations-fabric-1.12.4-mc1.21.1__9de8f755.jar",
-      "size": 1948132,
-      "sha256": "12e3bded47f6669030edf57b615e77de8d080f38d0313dd892c6d18833fc39fd",
-      "type": "mod"
+      "path": "mods/notenoughanimations-fabric-1.12.7-mc1.21.1.jar",
+      "type": "mod",
+      "size": 1876209,
+      "sha256": "bb80a203642110f110188cca5de0700a04c9004238b58594f3b43394283180c5",
+      "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/pPdRjl6T/notenoughanimations-fabric-1.12.7-mc1.21.1.jar"
     },
     {
       "path": "mods/observable-5.4.4.jar",
@@ -1436,11 +1457,11 @@
       "type": "mod"
     },
     {
-      "path": "mods/paladin-furniture-mod-1.4.4-fabric-mc1.21.1.jar",
-      "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_paladin-furniture-mod-1.4.4-fabric-mc1.21.1__503c9c7e.jar",
-      "size": 5831963,
-      "sha256": "b2ebbccb2ca1a3a6f02e906c554d2097f4a46bfcbe8a7d7bae8625faf866d185",
-      "type": "mod"
+      "path": "mods/paladin-furniture-mod-1.5.0-fabric-mc1.21.1.jar",
+      "type": "mod",
+      "size": 6203510,
+      "sha256": "fb963756346260fdf48f6a4659ca9c5675fa0bf5a6920f95f8aefa66af33af85",
+      "url": "https://cdn.modrinth.com/data/SISz7Qd3/versions/13jnBPDg/paladin-furniture-mod-1.5.0-fabric-mc1.21.1.jar"
     },
     {
       "path": "mods/panneau-1.21.1-1.1.0.jar",
@@ -1464,11 +1485,11 @@
       "type": "mod"
     },
     {
-      "path": "mods/plasmovoice-fabric-1.21.1-2.1.15.jar",
-      "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_plasmovoice-fabric-1.21.1-2.1.15__78823624.jar",
-      "size": 12353125,
-      "sha256": "c043597e9f8e57d78ce436bac22ee3a4e2b103221137fab900b65902175a5082",
-      "type": "mod"
+      "path": "mods/plasmovoice-fabric-1.21.1-2.1.17.jar",
+      "type": "mod",
+      "size": 12365966,
+      "sha256": "46e1a4ae51786457712991ba05bf573e2d11331aeadb63b7d108839def022a2b",
+      "url": "https://cdn.modrinth.com/data/1bZhdhsH/versions/6Q2QmcUp/plasmovoice-fabric-1.21.1-2.1.17.jar"
     },
     {
       "path": "mods/railways-0.3.0-beta+neoforge-mc1.21.1-heritage.5.jar",
@@ -1499,11 +1520,11 @@
       "type": "mod"
     },
     {
-      "path": "mods/skinlayers3d-fabric-1.11.2-mc1.21.1.jar",
-      "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_skinlayers3d-fabric-1.11.2-mc1.21.1__16ba708b.jar",
-      "size": 1988649,
-      "sha256": "392dd2e967f2ff3c83bd5fe71e528a05dd6a5f01bf4f0027b8fbe88d5f68c95b",
-      "type": "mod"
+      "path": "mods/skinlayers3d-fabric-1.11.4-mc1.21.1.jar",
+      "type": "mod",
+      "size": 1914438,
+      "sha256": "af04f7c2d59aa72ff8c872a348b0e0eef65d25e1ae73bfe2abac0732a6709814",
+      "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/U5tvqtlF/skinlayers3d-fabric-1.11.4-mc1.21.1.jar"
     },
     {
       "path": "mods/snuffles-1.3.0+1.21.1.jar",
@@ -1513,11 +1534,11 @@
       "type": "mod"
     },
     {
-      "path": "mods/sodium-fabric-0.8.12-beta.2+mc1.21.1.jar",
-      "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_sodium-fabric-0.8.12-beta.2_mc1.21.1__97ac7844.jar",
-      "size": 1573186,
-      "sha256": "ffe163da338e02547f31875be6a284879bda7c686b46c6b28bd75a2390e68b42",
-      "type": "mod"
+      "path": "mods/sodium-fabric-0.8.13+mc1.21.1.jar",
+      "type": "mod",
+      "size": 1574609,
+      "sha256": "3d43c14985a4deb19c654aad3393b454cf57e1ebcbba86c4ae6a98dfc60eca2d",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/SMxNOGZ6/sodium-fabric-0.8.13%2Bmc1.21.1.jar"
     },
     {
       "path": "mods/spark-1.10.109-fabric.jar",
@@ -1700,22 +1721,8 @@
       "size": 2851664,
       "sha256": "c1cd481ac7ec81b6cb82f162b235509568f6f1ab9e416ccfedaee15e79e1a795",
       "type": "shaderpack"
-    },
-    {
-      "path": "mods/dirtyaliasing-1.21.1-fabric-1.1.0.jar",
-      "url": "https://cdn.modrinth.com/data/kKmFt5JM/versions/9nXxdKEO/dirtyaliasing-1.21.1-fabric-1.1.0.jar",
-      "size": 57876,
-      "sha256": "0cd989a1566dd8876c2245178675d217519e9f671c34979e8b913468fe9425b8",
-      "type": "mod"
-    },
-    {
-      "path": "config/dirtyaliasing.properties",
-      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-39946e01ffb9f9ee60f38330/7232fec0a70a0557-config_dirtyaliasing.properties",
-      "size": 207,
-      "sha256": "7232fec0a70a05573bce249a4e0d60484f24b1bd6036429d296d22440caaf975",
-      "type": "config"
     }
   ],
-  "contentId": "39946e01ffb9f9ee60f38330f8fb1bda63866518f9c4fa9486853492d8466ad1",
-  "revision": "pack-39946e01ffb9f9ee60f38330"
+  "contentId": "a21ee3df93cf8f51307b5207108670c923d3831992bf1b90f9108298bad7581a",
+  "revision": "pack-6eb8369f143b54d74a8c8492"
 }
