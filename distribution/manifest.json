@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "modpackVersion": "1.0.280",
+  "modpackVersion": "1.0.281",
   "minecraftVersion": "1.21.1",
   "fabricLoaderVersion": "0.19.3",
-  "generatedAt": "2026-12-10T17:35:58Z",
-  "baseUrl": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-21631b25ca73fd24dea12ca2/",
+  "generatedAt": "2026-12-12T21:58:55Z",
+  "baseUrl": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-a84a36f55c90ed2e234fe54c/",
   "launcher": {
     "name": "Héritage Launcher",
     "serverName": "L'Héritage de Poudlard",
@@ -1735,8 +1735,15 @@
       "size": 738806,
       "sha256": "3a2095e5493ce8eb2d05320f4fe21606c93ef91223508beab1691bfbd764c4bd",
       "type": "mod"
+    },
+    {
+      "path": "mods/medicomage-0.1.0.jar",
+      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-a84a36f55c90ed2e234fe54c/6016333b29ff2b00-mods_medicomage-0.1.0.jar",
+      "size": 1070842,
+      "sha256": "6016333b29ff2b0090c3319a437abd8d3f530fe494aeae9c75573ee3125e7f24",
+      "type": "mod"
     }
   ],
-  "contentId": "21631b25ca73fd24dea12ca2c6b2818c5291eebd69b6767c1bdb8f40bfa09923",
-  "revision": "pack-21631b25ca73fd24dea12ca2"
+  "contentId": "a84a36f55c90ed2e234fe54c5e2336e892c5cce00b93871c59100e32210af8e2",
+  "revision": "pack-a84a36f55c90ed2e234fe54c"
 }
