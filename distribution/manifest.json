@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "modpackVersion": "1.0.281",
+  "modpackVersion": "1.0.282",
   "minecraftVersion": "1.21.1",
   "fabricLoaderVersion": "0.19.3",
-  "generatedAt": "2026-12-12T21:58:55Z",
-  "baseUrl": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-a84a36f55c90ed2e234fe54c/",
+  "generatedAt": "2026-12-12T22:23:22Z",
+  "baseUrl": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-3fdd4bcb61d8caa09ed4d74b/",
   "launcher": {
     "name": "Héritage Launcher",
     "serverName": "L'Héritage de Poudlard",
@@ -878,9 +878,9 @@
     {
       "path": "mods/Controlling-fabric-1.21.1-19.0.7.jar",
       "type": "mod",
-      "size": 83680,
-      "sha256": "152fae24e4a1fccf11f27c2feddba113a81592f24f016736b5fbecf63fd69ad4",
-      "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/MlF11VHz/Controlling-fabric-1.21.1-19.0.7.jar"
+      "size": 630,
+      "sha256": "f2e691e8851aa9eb6fbd2c350950a41cab9c7d62013fae83cac6a24579f43f15",
+      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-3fdd4bcb61d8caa09ed4d74b/f2e691e8851aa9eb-mods_Controlling-fabric-1.21.1-19.0.7.jar"
     },
     {
       "path": "mods/CreativeCore_FABRIC_v2.13.54_mc1.21.1.jar",
@@ -989,9 +989,9 @@
     },
     {
       "path": "mods/Searchables-fabric-1.21.1-1.0.2.jar",
-      "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_Searchables-fabric-1.21.1-1.0.2__e0fb374d.jar",
-      "size": 79531,
-      "sha256": "0b58a40a41db4a4af4ef84475b0ea330be3b18fdcac2eca68ede46d9f4df3d76",
+      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-3fdd4bcb61d8caa09ed4d74b/08aac51912885419-mods_Searchables-fabric-1.21.1-1.0.2.jar",
+      "size": 617,
+      "sha256": "08aac519128854197fa1b3c9b3a325fadc6a72e8aac64b924c76989df1a596f9",
       "type": "mod"
     },
     {
@@ -1137,9 +1137,9 @@
     {
       "path": "mods/fancymenu_fabric_3.11.1_MC_1.21.1.jar",
       "type": "mod",
-      "size": 38544780,
-      "sha256": "238d82b4b3ecd096c9304d18943360c29f6bff0a1b49c6ec140e5bde3b4b0d25",
-      "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/5gN8ZkT4/fancymenu_fabric_3.11.1_MC_1.21.1.jar"
+      "size": 630,
+      "sha256": "fd8fd962fb2e8c9065e05486956dd902b301a12d0ce70534aad4705b16a9ef8f",
+      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-3fdd4bcb61d8caa09ed4d74b/fd8fd962fb2e8c90-mods_fancymenu_fabric_3.11.1_MC_1.21.1.jar"
     },
     {
       "path": "mods/ferritecore-7.0.3-fabric.jar",
@@ -1276,9 +1276,9 @@
     },
     {
       "path": "mods/heritage-pause-menu-fix-1.3.5.jar",
-      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-a122930aa257443cd6a3195c/f627b4c66639dac4-mods_heritage-pause-menu-fix-1.3.5.jar",
-      "size": 106629,
-      "sha256": "f627b4c66639dac4b2678389c1ea68d24bbd9b38cdde040e312fd65559b4a486",
+      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-3fdd4bcb61d8caa09ed4d74b/6c15d8c97db29475-mods_heritage-pause-menu-fix-1.3.5.jar",
+      "size": 637,
+      "sha256": "6c15d8c97db29475c9397c843fe05cbb1965b7446eb1d489b09ccd1566fa3b00",
       "type": "mod"
     },
     {
@@ -1353,9 +1353,9 @@
     },
     {
       "path": "mods/konkrete_fabric_1.9.9_MC_1.21.jar",
-      "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_konkrete_fabric_1.9.9_MC_1.21__04f1c47c.jar",
-      "size": 786695,
-      "sha256": "06e912f99d59bf81c0676f1db936150ad4443d5674f59b3c55604540ba620841",
+      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-3fdd4bcb61d8caa09ed4d74b/1996f32edc31d986-mods_konkrete_fabric_1.9.9_MC_1.21.jar",
+      "size": 617,
+      "sha256": "1996f32edc31d98610686fe818a61b619a3cc8ca75a5b52a6e046d7706f8b913",
       "type": "mod"
     },
     {
@@ -1367,9 +1367,9 @@
     },
     {
       "path": "mods/lhdp-tab-ui-2.4.2.jar",
-      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-14e74bead80e1e291055b338/e4c16dd30db1a847-mods_lhdp-tab-ui-2.4.2.jar",
-      "size": 721883,
-      "sha256": "e4c16dd30db1a847e60610b992ead58f4d1dfaf3f66a2a1d63244968b693cb06",
+      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-3fdd4bcb61d8caa09ed4d74b/5ba4b8d76bf84054-mods_lhdp-tab-ui-2.4.2.jar",
+      "size": 625,
+      "sha256": "5ba4b8d76bf84054fe8fc5e2a7483466ab9d03de8cce8a6485c93e225cab3a9d",
       "type": "mod"
     },
     {
@@ -1409,9 +1409,9 @@
     },
     {
       "path": "mods/melody_fabric_1.0.10_MC_1.21.jar",
-      "url": "https://github.com/fraiyee14minecraft-dot/heritage-launcher-modpack/releases/download/modpack-latest/mods_melody_fabric_1.0.10_MC_1.21__ee0e7a31.jar",
-      "size": 188035,
-      "sha256": "223ab859b9cc246d8d6e5cec5e734f97be3aac545de6cda7743750262428ed83",
+      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-3fdd4bcb61d8caa09ed4d74b/25f84392af6243ce-mods_melody_fabric_1.0.10_MC_1.21.jar",
+      "size": 614,
+      "sha256": "25f84392af6243ce765b519265e49b991ec8943629f3c405bf72b93f07f7f232",
       "type": "mod"
     },
     {
@@ -1742,8 +1742,29 @@
       "size": 1070842,
       "sha256": "6016333b29ff2b0090c3319a437abd8d3f530fe494aeae9c75573ee3125e7f24",
       "type": "mod"
+    },
+    {
+      "path": "mods/heritage-interface-1.0.0.jar",
+      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-3fdd4bcb61d8caa09ed4d74b/1b9754fc39b76390-mods_heritage-interface-1.0.0.jar",
+      "size": 6113056,
+      "sha256": "1b9754fc39b76390758602f53dc8e197aee635790e66b6c27dcda153b49b8439",
+      "type": "mod"
+    },
+    {
+      "path": "mods/heritage-tab-1.0.1.jar",
+      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-3fdd4bcb61d8caa09ed4d74b/243bc2933eb9c50a-mods_heritage-tab-1.0.1.jar",
+      "size": 1615970,
+      "sha256": "243bc2933eb9c50a1a041fc4c57ab6337e82aa6b3468a6c99d75f23aece19456",
+      "type": "mod"
+    },
+    {
+      "path": "mods/heritage-magie-0.6.0.jar",
+      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-3fdd4bcb61d8caa09ed4d74b/4a745a0c9d360426-mods_heritage-magie-0.6.0.jar",
+      "size": 34434856,
+      "sha256": "4a745a0c9d36042652e57b2abe94e237fdd4d526ea13d7d97aed3508cdb975b5",
+      "type": "mod"
     }
   ],
-  "contentId": "a84a36f55c90ed2e234fe54c5e2336e892c5cce00b93871c59100e32210af8e2",
-  "revision": "pack-a84a36f55c90ed2e234fe54c"
+  "contentId": "3fdd4bcb61d8caa09ed4d74b38bcaf11e921b37b20ed90c2a6b1446f58b575fe",
+  "revision": "pack-3fdd4bcb61d8caa09ed4d74b"
 }
