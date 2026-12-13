@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "modpackVersion": "1.0.283",
+  "modpackVersion": "1.0.284",
   "minecraftVersion": "1.21.1",
   "fabricLoaderVersion": "0.19.3",
   "generatedAt": "2026-12-12T22:55:30Z",
-  "baseUrl": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-8968de7863cd7b5d1a6482ea/",
+  "baseUrl": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-863161a0dd434439d151fd0f/",
   "launcher": {
     "name": "Héritage Launcher",
     "serverName": "L'Héritage de Poudlard",
@@ -1738,9 +1738,9 @@
     },
     {
       "path": "mods/heritage-interface-1.0.0.jar",
-      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-8968de7863cd7b5d1a6482ea/196329692324930a-mods_heritage-interface-1.0.0.jar",
-      "size": 6113402,
-      "sha256": "196329692324930a5b0513dc4599084347375f3f0281a2cf3e92fa24e511eb34",
+      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-863161a0dd434439d151fd0f/32d3549ef550901d-mods_heritage-interface-1.0.0.jar",
+      "size": 6121734,
+      "sha256": "32d3549ef550901d5230dc3a084412bf762cf3d31aabaea1ec41fd32ac6db50b",
       "type": "mod"
     },
     {
@@ -1752,9 +1752,9 @@
     },
     {
       "path": "mods/heritage-magie-0.6.0.jar",
-      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-3fdd4bcb61d8caa09ed4d74b/4a745a0c9d360426-mods_heritage-magie-0.6.0.jar",
-      "size": 34434856,
-      "sha256": "4a745a0c9d36042652e57b2abe94e237fdd4d526ea13d7d97aed3508cdb975b5",
+      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-863161a0dd434439d151fd0f/ab70adfec786d430-mods_heritage-magie-0.6.0.jar",
+      "size": 48399114,
+      "sha256": "ab70adfec786d430dd74c6d8b62f3e95b24d47d4d49685a13d1966538140812c",
       "type": "mod"
     },
     {
@@ -1765,6 +1765,6 @@
       "type": "mod"
     }
   ],
-  "contentId": "8968de7863cd7b5d1a6482ea0437eea52a7a5f2fdf2bef19d8c9d15c0a34e89d",
-  "revision": "pack-8968de7863cd7b5d1a6482ea"
+  "contentId": "863161a0dd434439d151fd0f741cc4961b7e3dd1752cd446d7e1e82e6ca7f439",
+  "revision": "pack-863161a0dd434439d151fd0f"
 }
