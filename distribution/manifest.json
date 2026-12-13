@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "modpackVersion": "1.0.284",
+  "modpackVersion": "1.0.285",
   "minecraftVersion": "1.21.1",
   "fabricLoaderVersion": "0.19.3",
   "generatedAt": "2026-12-12T22:55:30Z",
-  "baseUrl": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-863161a0dd434439d151fd0f/",
+  "baseUrl": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-383f637b044b47737bbf0cf1/",
   "launcher": {
     "name": "Héritage Launcher",
     "serverName": "L'Héritage de Poudlard",
@@ -1738,9 +1738,9 @@
     },
     {
       "path": "mods/heritage-interface-1.0.0.jar",
-      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-863161a0dd434439d151fd0f/32d3549ef550901d-mods_heritage-interface-1.0.0.jar",
-      "size": 6121734,
-      "sha256": "32d3549ef550901d5230dc3a084412bf762cf3d31aabaea1ec41fd32ac6db50b",
+      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-383f637b044b47737bbf0cf1/a61fe442fb2b157a-mods_heritage-interface-1.0.0.jar",
+      "size": 6121735,
+      "sha256": "a61fe442fb2b157a1d9ccf612f3d614fc26ad5b772fe2bbc0f41de5300ac7469",
       "type": "mod"
     },
     {
@@ -1765,6 +1765,6 @@
       "type": "mod"
     }
   ],
-  "contentId": "863161a0dd434439d151fd0f741cc4961b7e3dd1752cd446d7e1e82e6ca7f439",
-  "revision": "pack-863161a0dd434439d151fd0f"
+  "contentId": "383f637b044b47737bbf0cf16c2a37031c4f9b77cfff5bdedf6bf9ae6e9aa471",
+  "revision": "pack-383f637b044b47737bbf0cf1"
 }
