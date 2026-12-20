@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "modpackVersion": "1.0.285",
+  "modpackVersion": "1.0.286",
   "minecraftVersion": "1.21.1",
   "fabricLoaderVersion": "0.19.3",
   "generatedAt": "2026-12-12T22:55:30Z",
-  "baseUrl": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-383f637b044b47737bbf0cf1/",
+  "baseUrl": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-e18846fde9e486eef41068ff/",
   "launcher": {
     "name": "Héritage Launcher",
     "serverName": "L'Héritage de Poudlard",
@@ -1738,16 +1738,16 @@
     },
     {
       "path": "mods/heritage-interface-1.0.0.jar",
-      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-383f637b044b47737bbf0cf1/a61fe442fb2b157a-mods_heritage-interface-1.0.0.jar",
-      "size": 6121735,
-      "sha256": "a61fe442fb2b157a1d9ccf612f3d614fc26ad5b772fe2bbc0f41de5300ac7469",
+      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-e18846fde9e486eef41068ff/a3d761add8670637-mods_heritage-interface-1.0.0.jar",
+      "size": 8266706,
+      "sha256": "a3d761add867063719e197c0476dca539d8783701b46796a3f5f11f6989194aa",
       "type": "mod"
     },
     {
       "path": "mods/heritage-tab-1.0.1.jar",
-      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-3fdd4bcb61d8caa09ed4d74b/243bc2933eb9c50a-mods_heritage-tab-1.0.1.jar",
-      "size": 1615970,
-      "sha256": "243bc2933eb9c50a1a041fc4c57ab6337e82aa6b3468a6c99d75f23aece19456",
+      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-e18846fde9e486eef41068ff/ace80ddadb7d1d80-mods_heritage-tab-1.0.1.jar",
+      "size": 1628701,
+      "sha256": "ace80ddadb7d1d809af582b1f762fe4608d58238790b38270ced8155198d408b",
       "type": "mod"
     },
     {
@@ -1763,8 +1763,15 @@
       "size": 1936101,
       "sha256": "44cd6ef4a5ca3671be413f041c0da66c8bbf325fd3156b5f81c62ace2c869fae",
       "type": "mod"
+    },
+    {
+      "path": "mods/heritage-points-1.0.3.jar",
+      "url": "https://github.com/Immersive-Studio-Corporation/heritage-launcher-modpack/releases/download/pack-e18846fde9e486eef41068ff/31b72517c786d647-mods_heritage-points-1.0.3.jar",
+      "size": 121562,
+      "sha256": "31b72517c786d6476ba795110e2370d551011dcd8536d305f191164f0582233b",
+      "type": "mod"
     }
   ],
-  "contentId": "383f637b044b47737bbf0cf16c2a37031c4f9b77cfff5bdedf6bf9ae6e9aa471",
-  "revision": "pack-383f637b044b47737bbf0cf1"
+  "contentId": "e18846fde9e486eef41068ff3a25e78c2326ca59c07d435f32d7b597f8bcba7d",
+  "revision": "pack-e18846fde9e486eef41068ff"
 }
